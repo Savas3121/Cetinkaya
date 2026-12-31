@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ÇETİNKAYA Yol Yardım & Nakliye | 7/24 Çekici</title>
+  <style>
+    :root {
+      --bg: #071326;
+      --bg-2: #0d203d;
+      --card: #11284b;
+      --yellow: #ffd400;
+      --yellow-dark: #e0b800;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --border: rgba(255,255,255,0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      background: #040c18;
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      font-size: 13px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .topbar .phones { display: flex; flex-wrap: wrap; gap: 12px; font-weight: 700; color: var(--yellow); }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(7, 19, 38, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      max-width: 1120px; margin: 0 auto; padding: 14px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    }
+    .brand { font-weight: 900; font-size: 20px; letter-spacing: 0.5px; color: var(--yellow); }
+    .links { display: flex; gap: 16px; font-size: 14px; flex-wrap: wrap; }
+    .links a:hover { color: var(--yellow); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 18px; border-radius: 12px; font-weight: 800; font-size: 15px;
+      border: 0; cursor: pointer;
+    }
+    .btn-yellow { background: var(--yellow); color: #071326; }
+    .btn-yellow:hover { background: var(--yellow-dark); }
+    .btn-outline { border: 1px solid var(--yellow); color: var(--yellow); background: transparent; }
+    .hero {
+      background: linear-gradient(180deg, rgba(7,19,38,0.85), rgba(7,19,38,0.98)), var(--bg-2);
+      padding: 48px 16px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .hero-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; align-items: center; }
+    .badge {
+      display: inline-block; background: rgba(255,212,0,0.16); color: var(--yellow);
+      border: 1px solid rgba(255,212,0,0.4); padding: 6px 12px; border-radius: 999px;
+      font-size: 13px; font-weight: 700; margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(28px, 5vw, 44px); line-height: 1.15; margin-bottom: 14px; font-weight: 900; }
+    .hero p { color: var(--muted); font-size: 16px; margin-bottom: 20px; }
+    .cta-stack { display: flex; flex-direction: column; gap: 10px; max-width: 420px; }
+    .panel {
+      background: var(--card); border: 1px solid var(--border); border-radius: 18px; padding: 20px;
+    }
+    .panel h2 { font-size: 20px; color: var(--yellow); margin-bottom: 8px; }
+    .checks { list-style: none; display: grid; gap: 8px; margin-top: 12px; font-size: 14px; }
+    .checks li::before { content: "✓ "; color: var(--yellow); font-weight: 900; }
+    section { padding: 44px 16px; }
+    .section-title { font-size: 26px; font-weight: 900; margin-bottom: 8px; }
+    .section-sub { color: var(--muted); margin-bottom: 22px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px;
+    }
+    .card h3 { font-size: 18px; color: var(--yellow); margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .contact-box { display: grid; gap: 12px; max-width: 540px; }
+    .wa-form { display: grid; gap: 10px; margin-top: 12px; }
+    input, textarea {
+      width: 100%; padding: 12px; border-radius: 10px; border: 1px solid var(--border);
+      background: #071326; color: var(--text); font-size: 14px;
+    }
+    footer {
+      background: #040c18; border-top: 1px solid var(--border);
+      padding: 24px 16px; text-align: center; color: var(--muted); font-size: 13px;
+    }
+    .float-bar {
+      position: fixed; right: 14px; bottom: 14px; z-index: 30;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .float-btn {
+      padding: 11px 14px; border-radius: 999px; font-weight: 800; font-size: 13px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>İstanbul İçi ve Dışı 7/24 Kesintisiz Hizmet</span>
+    <div class="phones">
+      <a href="tel:05334544037">0533 454 40 37</a>
+      <a href="tel:05072043437">0507 204 34 37</a>
+    </div>
+  </div>
+
+  <header>
+    <div class="nav">
+      <a class="brand" href="#">ÇETİNKAYA</a>
+      <nav class="links">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#araclarim">Araçlarım</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+      <a class="btn btn-yellow" href="tel:05334544037">7/24 Hemen Ara</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">7/24 Aktif Yol Yardım & Nakliye Ekibi</div>
+        <h1>ÇETİNKAYA – İstanbul İçi ve Dışı 7/24 Çekici ve Nakliye Hizmeti</h1>
+        <p>Taşımacılıkta Doğru Adres. Güvenilir, hızlı ve uygun fiyatlı yol yardım ve eşya/yük taşıma çözümleri.</p>
+        <div class="cta-stack">
+          <a class="btn btn-yellow" href="tel:05334544037">0533 454 40 37 (Hemen Ara)</a>
+          <a class="btn btn-outline" href="tel:05072043437">0507 204 34 37 (İkinci Hat)</a>
+          <a class="btn btn-yellow" href="[https://wa.me/905334544037?text=Merhaba%20%C3%87etinkaya%2C%20yol%20yard%C4%B1m%20%2F%20nakliye%20talebi%20olu%C5%9Fturmak%20istiyorum](https://wa.me/905334544037?text=Merhaba%20%C3%87etinkaya%2C%20yol%20yard%C4%B1m%20%2F%20nakliye%20talebi%20olu%C5%9Fturmak%20istiyorum)." target="_blank" rel="noopener">WhatsApp Konum / Talep Gönder</a>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Yolda mı Kaldınız?</h2>
+        <p style="color: var(--muted); font-size: 14px;">Konum atın, en yakın aracımız hemen yola çıksın.</p>
+        <ul class="checks">
+          <li>Güvenilir ve Sigortalı Taşıma</li>
+          <li>Hızlı Müdahale</li>
+          <li>Uygun Fiyat Garantisi</li>
+          <li>İstanbul Avrupa & Anadolu Yakası</li>
+          <li>Tüm Türkiye Şehirler Arası Nakliye</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="hizmetler">
+    <div class="container">
+      <h2 class="section-title">Hizmetlerimiz</h2>
+      <p class="section-sub">Acil yol yardım ve planlı taşımacılıkta tek adres.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>7/24 Oto Çekici</h3>
+          <p>Arıza, kaza veya yolda kalma durumlarında İstanbul içi ve şehirler arası güvenli çekici hizmeti.</p>
+        </div>
+        <div class="card">
+          <h3>Yol Yardım</h3>
+          <p>Akü takviyesi, lastik değişimi ve acil durum desteğiyle hızlı çözüm.</p>
+        </div>
+        <div class="card">
+          <h3>Nakliye & Taşımacılık</h3>
+          <p>Parça eşya, ticari yük ve panelvan taşımacılığında zamanında teslimat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="araclarim" style="background: var(--bg-2);">
+    <div class="container">
+      <h2 class="section-title">Araçlarım</h2>
+      <p class="section-sub">Çekici ve panelvan araç</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Çekici Araç</h3>
+          <p>Araç kurtarma ve taşıma operasyonlarına hazır çekici donanımı.</p>
+        </div>
+        <div class="card">
+          <h3>Panelvan Araç</h3>
+          <p>Şehir içi ve şehirler arası yük/eşya taşımacılığı için pratik panelvan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="iletisim">
+    <div class="container">
+      <h2 class="section-title">İletişim</h2>
+      <p class="section-sub">Hemen arayın veya WhatsApp üzerinden konum gönderin.</p>
+      <div class="contact-box">
+        <a class="btn btn-yellow" href="tel:05334544037">Ara: 0533 454 40 37</a>
+        <a class="btn btn-outline" href="tel:05072043437">Ara: 0507 204 34 37</a>
+        <form class="wa-form" onsubmit="event.preventDefault(); const n=document.getElementById('ad').value||''; const m=document.getElementById('not').value||'Yol yardım / nakliye talebi'; window.open('[https://wa.me/905334544037?text='+encodeURIComponent('Ad](https://wa.me/905334544037?text='+encodeURIComponent('Ad): '+n+' - '+m),'_blank');">.
+          <input id="ad" type="text" placeholder="Adınız Soyadınız" />
+          <textarea id="not" rows="3" placeholder="Konumunuz ve ihtiyacınız (çekici / nakliye)"></textarea>
+          <button class="btn btn-yellow" type="submit">WhatsApp ile Gönder</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    ÇETİNKAYA Yol Yardım & Nakliye • 0533 454 40 37 • 0507 204 34 37
+  </footer>
+
+  <div class="float-bar">
+    <a class="float-btn btn-yellow" href="tel:05334544037">Ara</a>
+    <a class="float-btn btn-outline" style="background:#071326;" href="[https://wa.me/905334544037](https://wa.me/905334544037)" target="_blank" rel="noopener">WP</a>
+  </div>
+</body>
+</html>
